@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robson Thomaz - Dev Fullstack</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="hamburger" id="hamburger">☰</button>
+
+        <ul class="menu" id="menu">
+          <li><a href="#quem-sou">Quem sou</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contate-me!</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container">
+        <p class="quem-sou">
+          Olá, eu sou <span class="name marcador">Robson Thomaz</span>
+        </p>
+      </div>
+      <p class="o-que-faco">
+        Desenvolvo soluções web sob demanda para seu negócio, chega de pedir pro
+        sobrinho fazer e sair mal feito!
+      </p>
+    </main>
+    <section>
+      <div class="titulo-secao" id="quem-sou">
+        <span>Quem sou</span>
+      </div>
+      <div class="apresentacao">
+        <p>
+          Olá, me chamo <b>Robson Thomaz</b>, casado, tenho 30 anos, sou
+          estudante de Análise e Desenvolvimento de Sistemas, aluno do programa
+          SCTEC e autodidata na maior parte do tempo.
+        </p>
+        <p>Tenho como objetivo de me tornar um dev fullstack.</p>
+        <p>Atualmente estudo HTML, CSS, Javascript, React, Python e Inglês.</p>
+        <p>
+          Na minha experiência profissional anterior eu fui Subgerente de uma
+          grande rede de Atacarejo aqui de Santa Catarina, onde me dediquei por
+          quase uma decada ao projeto.
+        </p>
+        <p>
+          Por mais que minha carreira até o momento tenha apontado para gestão e
+          liderança, levo comigo as softskills que adquiri neste período,
+          visando unir com as hardskills que almejo.
+        </p>
+        <p>
+          Foi uma decisão muito planejada, decidi realizar uma transição de
+          carreira, para esta paixão que sempre me acompanhou ao longo da vida
+          que é a tecnologia.
+        </p>
+      </div>
+      <section>
+      <div class="titulo-secao">
+        <span id="projetos">Projetos</span>
+      </div>
+      <div class="container-card">
+        <div class="card">
+          <span class="titulo-card">Projeto 1</span>
+          <p>Clássico jogo tic-tac-toe, ou Jogo da Velha</p>
+          <a href="jogo-da-velha/index.html" target="_blank"
+            ><img
+              src="imagens/jogo-velha.png"
+              height="140"
+              width="225"
+              alt="Jogo da Velha"
+          /></a>
+        </div>
+
+        <div class="card">
+          <span class="titulo-card">Projeto 2</span>
+          Landing page de apresentação pessoal
+          <a href="#"
+            ><img
+              src="imagens/landing.png"
+              height="140"
+              width="225"
+              alt="Jogo da Velha"
+          /></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span id="contato">Contato</span>
+      <div class="icones">
+        <a href="https://github.com/robsonhl" target="_blank"
+          ><img
+            src="https://www.svgrepo.com/show/394174/github.svg"
+            class="icon"
+            alt="Github"
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/robson-henrique-thomaz-de-lima-590b06166/"
+          target="_blank"
+          ><img
+            src="https://www.svgrepo.com/show/521725/linkedin.svg"
+            class="icon"
+            alt="Linkedin"
+        /></a>
+        <a href="https://wa.me/+5548984089196" target="_blank"
+          ><img
+            src="https://www.svgrepo.com/show/452133/whatsapp.svg"
+            class="icon"
+            alt="Whatsapp"
+        /></a>
+      </div>
+    </footer>
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const menu = document.getElementById("menu");
+
+      hamburger.addEventListener("click", () => {
+        menu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

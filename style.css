@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-color: #f5f7fa;
+}
+
+
+
+a {
+  text-decoration: none;
+  color: #dbddd8;
+}
+
+nav {
+  position: relative;
+}
+header {
+  display: flex;
+  position: absolute;
+  right: 0;
+  margin-right: 20px;
+  justify-content: right;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+li {
+  list-style: none;
+  align-items: center;
+  color: #dbddd8;
+}
+
+li:hover {
+  text-decoration: underline;
+  text-decoration-color: dbddd8;
+  text-decoration-thickness: 1px;
+}
+
+.name {
+  color: #00b4d8;
+}
+
+/* colocar media query aqui para consertar a resolução da caixa  */
+.container {
+  display: grid;
+  grid-template-columns: 768px 1fr 1fr;
+  justify-content: space-between;
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+  background: #1c1c1c;
+}
+
+.quem-sou {
+  color: #dbddd8;
+  margin-left: 150px;
+  margin-top: 120px;
+  font-size: 90px; /*colocar media query aqui para alterar a fonte conforme resolução */
+}
+
+.o-que-faco {
+  color: #dbddd8;
+  max-width: 500px;
+  margin-left: auto;
+  margin-top: auto;
+  font-size: 24px;
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+}
+
+.marcador {
+  margin: 0 -0.4em;
+  padding: 0.1em 0.4em;
+  border-radius: 0.8em 0.3em;
+  background: transparent;
+  background-image: linear-gradient(
+    to right,
+    rgba(0, 23, 235, 0.1),
+    rgba(0, 23, 235, 0.1) 4%,
+    rgba(0, 23, 235, 0.3)
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.container-card {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  max-width: 60%;
+}
+
+.titulo-card {
+  font-size: 1.5rem;
+  align-items: center;
+  display: block;
+  margin: auto;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 15px;
+}
+
+.card {
+  height: 240px;
+  width: 240px;
+  background-color: #fff;
+  border-radius: 14px;
+  border: 1px solid #1c1c1c1a;
+  padding: 15px;
+}
+
+.titulo-secao {
+  margin: 60px 0 30px 0;
+  font-size: 36px;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.apresentacao {
+  text-align: center;
+}
+
+footer {
+  background-color: #1c1c1c;
+  color: #f5f7fa;
+  width: 100%;
+  height: 200px;
+  padding-top: 30px;
+  font-size: 36px;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+.icones {
+  margin-top: 50px;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+}
+@media (width < 768px) {
+  .container-card {
+    flex-direction: column;
+    gap: 10px;
+}
+  
+}
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .container-card{
+     max-width: 100%;
+  }
+
+  .o-que-faco {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background: #111;
+    padding: 20px;
+    width: 200px;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .quem-sou, .name{
+    font-size: 76px;
+    margin-left: 25px;
+    max-width: 100vw;
+  }
+}
+
+
